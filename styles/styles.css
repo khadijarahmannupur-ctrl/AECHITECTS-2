@@ -1,0 +1,327 @@
+
+/* sheard styels */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+.open-sans-font {
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+}
+.paragraph{
+    color: #727272;
+    font-size: 1rem;
+    line-height: 26px;
+}
+.btn{
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: white;
+    background-color: #FF900E;
+    border: none;
+    border-radius: 8px;
+    padding: 20px 25px;
+    margin-bottom: 50px;
+}
+.setion-title{
+    font-size: 2.8rem;
+    font-weight: bold;
+    color: #131313;
+}
+
+/* main styles  */
+header{
+    /* max-width: 1920px; */
+    margin: 0 auto;
+    background-color: rgba(255, 144, 14, 0.1);
+}
+
+/* navbar styles */
+
+nav{
+    border: 1px solid red;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 auto;
+    max-width: 1452px;
+    padding-top: 50px;
+}
+
+nav .manu{
+     display: flex;
+     justify-content: center;
+     
+     
+}
+.manu li{
+    list-style-type: none;
+}
+.manu a{
+    text-decoration: none;
+    color: #424242;
+    font-size: 1.125rem;
+    font-weight: 500;
+    line-height: 26px;
+    margin-left: 60px;
+}
+
+/* banner styles */
+#banner{
+    max-width: 1440px;
+    margin: 0 auto;
+}
+.banner-content{
+    max-width: 862px;
+    margin: 0 auto;
+    text-align: center;
+} 
+.banner-content h1{
+    color: #131313;
+    font-size: 4rem;
+    font-weight: bold;
+    margin-top: 116px;
+    margin-bottom: 30px;
+}
+.banner-content p{
+    margin-bottom: 32px;
+}
+.banner-image img{
+    max-width: 100%;
+}
+
+/* quicklist styles */
+#quicklist{
+    max-width: 1360px;
+    margin: 0 auto;  
+    align-items: center;
+    display: flex;
+    margin-top: 80px;
+    
+}
+/* #quicklist, .quicklist-container{
+    align-items: center;
+    display: flex;
+} */
+.quicklist-image{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+.quicklist-content{
+    margin-left: 115px;
+    max-width: 535px;
+}
+.quicklist-content h2{
+    max-width: 460px;
+    line-height: 50px;
+    margin-bottom: 24px;
+}
+.quicklist-content .qu{
+    font-size: 2.8rem;
+    font-weight: 500;
+    color: #727272;
+}
+.quicklist-content .of{
+    font-size: 2.8rem;
+    font-weight: bold;
+    color: #131313;
+}
+.quicklist-content .fe{
+    font-size: 2.8rem;
+    font-weight: bold;
+    color: #FF900E;
+}
+.quicklist-content p{
+    margin-bottom: 32px;
+    line-height: 30px;
+}
+
+/* features styrls */
+#features{
+    max-width: 1440px;
+    margin: 0 auto;
+    display: flex;
+    gap: 100px;
+    margin-top: 135px;
+}
+.features-content{
+    max-width: 585px;
+}
+.features-content h2{
+    border-left: 5px solid #FF900E;
+    padding-left: 25px;
+    margin-bottom: 25px;
+}
+.features-content .dis-p{
+    padding-bottom: 30px;
+}
+.features-card{
+    padding: 30px;
+    box-shadow: 0 4px 30px 0 rgba(0, 0, 0, 0.08);
+    margin-bottom: 30px;
+    border-radius: 8px;
+}
+.features-card h4{
+    font-size: 1.25rem;
+    font-weight: 600;
+    padding-bottom: 15px;
+    
+}
+.features-image img{
+    width: 100%;
+}
+.features-image button{
+    padding: 35px 32px;
+    margin-left: -80px;
+    margin-top: -100px;
+}
+.badge-h{
+    font-size: 3.5rem;
+    font-weight: bold;
+    line-height: 70px;
+}
+.badge-p{
+    font-size: 1.5rem;
+    font-weight: 500;
+    line-height: 40px;
+}
+
+/* some fact section styels */
+#somefact{
+    max-width: 1400px;
+    margin: 0 auto;
+    margin-top: 130px;
+}
+#somefact p{
+    max-width: 540px;
+    margin-top: 25px;
+    margin-bottom: 100px;
+}
+.display-flex{
+    display: flex;
+    margin: 0 auto;
+}
+.facts-container{
+    max-width: 1340px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 125px;
+
+}
+.facts-card{
+    max-width: 240px;
+    border: 3px solid #FF900E;
+    border-radius: 8px;
+    align-items: center;
+    text-align: center;
+    padding: 45px 35px 60px 35px;
+}
+.facts-card h3{
+    font-size: 2.8rem;
+    font-weight: 600;
+    color: #424242;
+    margin-top: 10px;
+}
+#fc-h4{
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #727272;
+    margin: 5px 0 0;
+}
+
+/* sponsores section */
+
+#sponsors{
+    max-width: 1440px;
+    margin: 0 auto;
+    margin-top: 180px;
+
+}
+.sponsors-info{
+    max-width: 540px;
+    margin: 0 auto;
+    text-align: center;
+}
+.sponsors-info h2{
+    margin-bottom: 24px;
+}
+.sponsors-info p{
+    margin-bottom: 50px;
+}
+.sponsors-image{
+    max-width: 1440px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 100px;
+    filter: grayscale(100%);
+}
+/* footer section */
+
+.footer-content{
+    max-width: 1440px;
+    margin: 0 auto;
+    margin-top: 130px;
+    margin-bottom: 215px;
+    background-color: #FFF4E7;
+}
+.footer-content p{
+    max-width: 620px;
+    margin: 0 auto;
+    padding: 38px;
+}
+
+/* responsive styles */
+@media screen and (max-width:576px) {
+    .navber, .manu, #quicklist, #features{
+        flex-direction: column;
+        gap: 20px;
+        
+    }
+    .quicklist-content{
+        text-align: center;
+        align-items: center;
+        margin: 0 auto;
+    }
+    .quicklist-image,
+    .facts-container,
+    .sponsors-image
+    {
+        grid-template-columns: repeat(1, 1fr);
+    }
+    /* features */
+    .features-image button{
+        /* max-width: 340px;
+        margin: 0 auto; */
+        margin-top: 20px;
+        margin-left: 50px;
+    }
+    /* facts-section */
+    .facts-container h2 p{
+        margin: 0 auto;
+        text-align: center;
+        justify-items: center;
+    }
+    .facts-card{
+        margin: 0 auto;
+    }
+    /* sponsor section */
+    .sponsors-image{
+        margin: 0 auto;
+        gap: 20px;
+        justify-items: center;
+    }
+    /* footer section */
+    .footer-content p{
+        text-align: center;
+    }
+
+
+    
+}
